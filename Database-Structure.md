@@ -1,0 +1,2 @@
+![Database Diagram1](https://user-images.githubusercontent.com/67168444/166154133-3302cf58-27c5-4b1d-84d0-2a1786d8fac2.png)
+The above image shows the structure of our database which is hosted on firebase. The connections between the tables are shown by lines. The admins and protocols tables are their own separate entities and have no relations with any of the other tables.
